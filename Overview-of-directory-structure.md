@@ -1,41 +1,54 @@
-Welcome to the FastMulThreshold-DSA wiki!
-bootnode-test.sh, gsmpc-test.sh: new automatic test scripts
 
-build.sh, Makefile: modified compiled code script
+## Code structure
+```
+├── LICENSE
+├── Makefile
+├── README.md
+├── bin
+├── bootnode-test.sh
+├── build
+├── build.sh
+├── cmd
+├── crypto
+├── docker
+├── ethdb
+├── go.mod
+├── go.sum
+├── gofmt.sh
+├── gsmpc-test.sh
+├── internal
+├── node
+├── p2p
+├── rpc
+├── smpc
+├── smpc-lib
+└── test
+```
 
-gofmt.sh: new go fmt code script
+## Code details
 
-go.mod, go.sum: newly added go mod files
+bin/cmd/: cmd programs such as gsmpc, gsmpc-client
 
-LICENSE: license file
-
-README.md: modified readme file
-
-./bin/cmd/: Store compiled programs such as gsmpc, gsmpc-client
-
-build: It is related to the compilation and is introduced by the Ethereum source code.
+build: It is related to the compilation and is forked from the go-ethereum source code.
 
 cmd: store the source code of the program module
 
-crypto: Encryption related modules, introduced by Ethereum.
+crypto: Encryption related modules, forked from the go-ethereum.
 
-docker: docker related, no changes.
+docker: docker files.
 
-ethdb: related to level db, introduced by Ethereum.
+ethdb: forked from the go-ethereum.
 
-internal:
-Introduced by Ethereum, but modified, list.go/logger.go/map.go/path.go/sep.go is added in the common directory
+internal: forked from the go-ethereum, modified, list.go/logger.go/map.go/path.go/sep.go is added in the common directory
 
+node: forked from the go-ethereum.
 
-node: Introduced by Ethereum.
+p2p: forked from the go-ethereum.
 
-p2p: Introduced by Ethereum.
+rpc: forked from the go-ethereum, new code in the smpc directory, provide rpc service of the gsmpc program.
 
-rpc: Introduced by Ethereum, new files in the smpc directory are added. They are the rpc entry of the gsmpc program.
+smpc: core code of keygen/sign/reshare functions, etc.
 
-smpc: Completely add code to realize keygen/sign/reshare functions, etc.
+smpc-lib: core libs of gg18/gg20 algorithm.
 
-smpc-lib: completely new code to implement algorithms such as gg18/gg20.
-
-test: completely new, an automated test script is implemented, when the source code make all is completed, make is available
-The gsmpc-test command runs.
+test: test script.
