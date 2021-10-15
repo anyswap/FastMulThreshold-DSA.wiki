@@ -1,10 +1,10 @@
-### 1. dcrm_getReqAddrNonce(account string) string
+### 1. smpc_getReqAddrNonce(account string) string
 
 account is the fusion account that initiated the req addr.
 
-The return value is the nonce value of the application address of the fusuon account.
+The return value is the nonce value of the application address of the ethereum account.
 
-### 2.  dcrm_reqDcrmAddr(raw string) string
+### 2.  smpc_reqDcrmAddr(raw string) string
 
 The ‘raw’ is a signed special transaction for application of address. The nonce of the transaction is obtained through the rpc dcrm_getReqAddrNonce function. The data format is:  
 
@@ -32,7 +32,7 @@ sigN = "pubkey@IP:PORT" + hex.EncodeToString(crypto.Sign(crypto.Keccak256(pubkey
 
 The return value is the key of the address.
 
-### 3. dcrm_getCurNodeReqAddrInfo(geter_acc string) string
+### 3. smpc_getCurNodeReqAddrInfo(geter_acc string) string
 
 geter_acc is the login user account corresponding to the node calling the rpc.
 
@@ -55,7 +55,7 @@ The return value is the unprocessed req addr information in the current rpc node
 }
 ```
 
-### 4.  dcrm_acceptReqAddr(raw string) string
+### 4.  smpc_acceptReqAddr(raw string) string
 
 'raw' is a special transaction that agrees to reqaddr after signing, the data format is:
 ```json
@@ -71,7 +71,7 @@ accept is AGREE or DISAGREE
 
 The return value is information such as success or failure.
 
-### 5.  dcrm_getAccounts(geter_acc,mode string)  string
+### 5.  smpc_getAccounts(geter_acc,mode string)  string
 
 geter_acc is the login user account corresponding to the node calling the rpc
 
@@ -84,26 +84,26 @@ The return value is the set of all the account addresses participating in the ca
 }
 ```
 
-### 6.  dcrm_getAccountsBalance(pubkey string,geter_acc string) string
+### 6.  smpc_getAccountsBalance(pubkey string,geter_acc string) string
 
 Pubkey is a co-managed account.
 geter_acc is the login user account corresponding to the node calling the rpc.
 The return value is the balance of each currency under the condominium account.
 
-### 7.  dcrm_getReqAddrStatus(key string) string
+### 7.  smpc_getReqAddrStatus(key string) string
 
 The returned data is： {"Status":"xxx","PubKey":"xxx","Tip":"xxx","Error":"xxx","AllReply":"xxx","TimeStamp":"xxx"}
 
 where AllReply is the answer to whether all nodes in the group agree with req addr or not，in format {} or {"Enode": "xxx1","Status": "Agree","Timestamp": "xxxx","Initiator":"0"}
 
-### 8.  dcrm_getBalance(account string,cointype string,dcrmaddr string) string
+### 8.  smpc_getBalance(account string,cointype string,dcrmaddr string) string
 
 account is the fusion account of the initiator, empty if not exists
 dcrmaddr is the dcrm from address of lockout, empty if not exists
 
 The return value is the balance of the corresponding currency of the dcrm address.
 
-### 9. dcrm_sign(raw string) string
+### 9. smpc_sign(raw string) string
 'raw' is a special transaction of sign after signing. The nonce of the transaction is obtained through the dcrm_getSignNonce function. The data format is: 
 ```json
 {
@@ -128,7 +128,7 @@ timestamp: The time when the user initiated this sign.
 
 The return value is rsv
 
-### 10. dcrm_acceptSign(raw string) string
+### 10. smpc_acceptSign(raw string) string
 
 'raw' is a special transaction that agrees to sign after signing, the data format is:
 ```json
@@ -145,13 +145,13 @@ accept is AGREE/DISAGREE
 
 The return value is information such as success or failure.
 
-### 11. dcrm_getSignNonce(account string) string
+### 11. smpc_getSignNonce(account string) string
 
 account is the fusion account of the initiator.
 
 The return value is the nonce value of the sign of the fusuon account.
 
-### 12. dcrm_getCurNodeSignInfo(geter_acc string) string
+### 12. smpc_getCurNodeSignInfo(geter_acc string) string
 
 geter_acc is the login user account corresponding to the node calling the rpc
 
@@ -173,7 +173,7 @@ The return value is the information of the unprocessed sign in the current rpc n
 }
 ```
 
-### 13. dcrm_getSignStatus(key string) string
+### 13. smpc_getSignStatus(key string) string
 
 The returned data is:
 ```json
@@ -181,7 +181,7 @@ The returned data is:
 ```
 where AllReply is the answer to whether all nodes in the group agree to sign or not，in form `{}` or `{"Enode": "xxx1","Status": "Agree","Timestamp": "xxxx","Initiator":"0"}`
 
-### 14. dcrm_reShare(raw string) string
+### 14. smpc_reShare(raw string) string
 'raw' is a special transaction of reshare after signing, the data format is:  
 ```json
 {
@@ -197,7 +197,7 @@ where AllReply is the answer to whether all nodes in the group agree to sign or 
 }
 ```
 
-pubkey is the dcrm public key
+pubkey is the smpc public key
 groupid is the id of the group to be reshared.
 tsgroupid is the group id composed of group members who have private key fragments selected for reshare. It is a subgroup of groupid. The number of its members must be greater than or equal to the threshold and cannot be a node that has lost private key fragments.
 threshold is the threshold value, such as 3/3 or 2/3.
@@ -212,7 +212,7 @@ timestamp:time when the user initiate this sign.
 
 The return value is the key of this reshare.
 
-### 15. dcrm_acceptReShare(raw string) string
+### 15. smpc_acceptReShare(raw string) string
 
 'raw' is a special transaction that agrees to reshare after signing, and the data format is:
 ```json
@@ -229,7 +229,7 @@ accept is AGREE/DISAGREE
 
 The return value is information such as success or failure.
 
-### 16. dcrm_getCurNodeReShareInfo() string
+### 16. smpc_getCurNodeReShareInfo() string
 
 The return value is the unprocessed reshare information in the current rpc node, the format is:
 ```json
@@ -250,7 +250,7 @@ The return value is the unprocessed reshare information in the current rpc node,
 }
 ```
 
-### 17. dcrm_getReShareStatus(key string) string
+### 17. smpc_getReShareStatus(key string) string
 
 The returned data is: 
 ```json
