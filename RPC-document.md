@@ -192,7 +192,7 @@ where AllReply is the answer to whether all nodes in the group agree to sign or 
 "ThresHold":"XXX",
 "Account":"XXX",
 "Mode":"XXX",
-"Sigs":"Sig1 | Sig2 | ... | SigN"   //用|分隔
+"Sigs":"Sig1 | Sig2 | ... | SigN"  
 "TimeStamp":"XXX"
 }
 ```
