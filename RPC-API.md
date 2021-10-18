@@ -6,7 +6,7 @@ The return value is the nonce value of the account.
 
 ### 2.  smpc_reqSmpcAddr(raw string) string
 
-‘raw’ is a signed special transaction for the request of generating public key. The nonce of the transaction is obtained through the rpc smpc_getReqAddrNonce. The data format is:  
+`raw` is a signed special transaction for the request of generating public key. The nonce of the transaction is obtained through the rpc smpc_getReqAddrNonce. The data format is:  
 
 ```json
 {
@@ -64,7 +64,7 @@ The return value is the unprocessed request of generating public key in the curr
 
 ### 4.  smpc_acceptReqAddr(raw string) string
 
-'raw' is a special transaction that agrees to the request of generating public key, the data format is:
+`raw` is a special transaction that agrees to the request of generating public key, the data format is:
 ```json
 {
 "TxType":"ACCEPTREQADDR",
@@ -123,7 +123,7 @@ The return value is the balance of the mpc address.
 
 ### 9. smpc_sign(raw string) string
 
-'raw' is a special transaction of the request of signing . The nonce of the transaction is obtained through the smpc_getSignNonce. The data format is: 
+`raw` is a special transaction of the request of signing . The nonce of the transaction is obtained through the smpc_getSignNonce. The data format is: 
 ```json
 {
 "TxType":"SIGN",
@@ -154,7 +154,7 @@ The return value is the sign result(rsv).
 
 ### 10. smpc_acceptSign(raw string) string
 
-'raw' is a special transaction that agrees to the request of signing, the data format is:
+`raw` is a special transaction that agrees to the request of signing, the data format is:
 ```json
 {
 "TxType":"ACCEPTSIGN",
@@ -210,7 +210,7 @@ where `AllReply` is the answer to whether all nodes in the group agree to sign o
 
 ### 14. smpc_reShare(raw string) string
 
-'raw' is a special transaction of the request of resharing, the data format is:  
+`raw` is a special transaction of the request of resharing, the data format is:  
 ```json
 {
 "TxType":"RESHARE",
@@ -255,7 +255,7 @@ The return value is the key of the unique ID of this request .
 
 ### 15. smpc_acceptReShare(raw string) string
 
-'raw' is a special transaction that agrees to the request of resharing, and the data format is:
+`raw` is a special transaction that agrees to the request of resharing, and the data format is:
 ```json
 {
 "TxType":"ACCEPTRESHARE",
