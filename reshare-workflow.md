@@ -57,8 +57,8 @@ Let's say node 5 is deleted.（Suppose enodeId of node 5 is XXX, then find the d
 
 ### 7. Set new groups
 Now node 5 is to be replaced with node 6, and suppose node 1, 2, 3 (the threshold is 3/5) is involved to perform the reshare procedure.
-- get group id of node 1,2,3,4,6 and get subgroup id of node 1,2,3.At the end of the step, it returns the group id of 1, 2, 3, 4, 6 and subgroup id of 1,2,3.
-- the second parameter is an array of 1,2,3,4,5 node enodes.
+- get group id of node 1,2,3,4,6 and get subgroup id of node 1,2,3.At the end of this step, it returns the group id of 1, 2, 3, 4, 6 and subgroup id of 1,2,3.
+- the second parameter is an array of 1,2,3,4,6 node enodes.
 - the 1,2,3 nodes participating in the reshare are the first three of the array in turn,... and so on. 
 ```
 curl -X POST -H "Content-Type":application/json --data '{"jsonrpc":"2.0","method":"smpc_reshareGroup","params":["3/5", ["enode://b09164962e543bf450d14b7cd75be26c04b972be3a21efbfc1c755e7afba1b2f357e8564fc512ffe800fce3ac2bff7eff7e9641c40700f74fae12b4c35fb200f@127.0.0.1:5871","enode://851b80b7fab4dd829cc96a4cc3f48618e72ee0d7d241136b20853636a99fa17b708c8ef988ba9b2bc9d887b5ca30eb22589b5d76064eeeb459f0f2a17fcfdbcb@127.0.0.1:5872","enode://42dd79aa38dc7329af9c27578ce447496b844ceae0e95878b9577fc29b157ade4d0e7052071c9c25f70238bec091a1793d02e4b94bd2d9836c855fbb007d0712@127.0.0.1:5873","enode://8ec627b2369b828426b10decfe42d3b3f4158970aeb337fcd1e6347e0de45d11f8f0288fb32f01b45a6c3e95389639c5ed657e617b93e848b3a8533f7ff6c19b@127.0.0.1:5874","enode://dfc1a09104d63734ddbb8a7a5e2d7b73888767bb4f4b596b12e3f9603b32bc3b04afaaceb28b8fdb0fa126a5422b9fc4b1c6de69e331d6d3c882cab5465505b1@127.0.0.1:5876"]],"id":67}' http://127.0.0.1:5871
