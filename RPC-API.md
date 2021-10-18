@@ -19,23 +19,23 @@ The return value is the nonce value of the account.
 }
 ```
 
-model = “0” co-management mode
+`model` = “0” co-management mode
 
-model = “1” non-co-management mode
+`model` = “1” non-co-management mode
 
-threshold is the threshold value, such as 3/3 or 2/3.
+`threshold` is the threshold value, such as 3/3 or 2/3.
 
-timestamp:The time when the user initiates this request.
+`timestamp`:The time when the user initiates this request.
 
-Sig1 ---- SigN is empty when mode = 1
+`Sig1` ---- `SigN` is empty when mode = 1
 
-Sig1 = enodeID1@IP1:PORT1 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID1), privateKey1))
+`Sig1` = enodeID1@IP1:PORT1 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID1), privateKey1))
 
-Sig2 = enodeID2@IP2:PORT2 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID2), privateKey2))
+`Sig2` = enodeID2@IP2:PORT2 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID2), privateKey2))
 
 ....
 
-sigN = enodeIDN@IPN:PORTN + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeIDN), privateKeyN))
+`SigN` = enodeIDN@IPN:PORTN + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeIDN), privateKeyN))
 
 The return value is the key of the unique ID of this request .
 
@@ -74,9 +74,9 @@ The return value is the unprocessed request of generating public key in the curr
 }
 ```
 
-key is the unique ID of the request to be agreed
+`key` is the unique ID of the request to be agreed
 
-accept is AGREE or DISAGREE
+`accept` is AGREE or DISAGREE
 
 The return value is the status such as success or failure.
 
@@ -138,17 +138,17 @@ The return value is the balance of the mpc address.
 }
 ```
 
-pubkey is the public key.
+`pubkey` is the public key.
 
-MsgHash is the hash to be signed.
+`MsgHash` is the hash to be signed.
 
-MsgContext is the corresponding unsigned transaction context information.
+`MsgContext` is the corresponding unsigned transaction context information.
 
-The value of keytype is "EC256K1" or "ED25519".
+The value of `keytype` is "EC256K1" or "ED25519".
 
-threshold is the threshold value, such as 3/3 or 2/3.
+`threshold` is the threshold value, such as 3/3 or 2/3.
 
-timestamp: The time when the user initiated this request.
+`timestamp`: The time when the user initiated this request.
 
 The return value is the sign result(rsv).
 
@@ -164,9 +164,9 @@ The return value is the sign result(rsv).
 }
 ```
 
-key is the unique ID of the request of signing to be agreed
+`key` is the unique ID of the request of signing to be agreed
 
-accept is AGREE/DISAGREE
+`accept` is AGREE/DISAGREE
 
 The return value is the status such as success or failure.
 
@@ -225,31 +225,31 @@ where `AllReply` is the answer to whether all nodes in the group agree to sign o
 }
 ```
 
-pubkey is the public key.
+`pubkey` is the public key.
 
-groupid is the id of the group contain all nodes.
+`groupid` is the id of the group contain all nodes.
 
-tsgroupid is the id of subgroup which node is involved to perform the reshare procedure. The number of its members must be greater than or equal to the threshold and cannot be a node that has lost private key.
+`tsgroupid` is the id of subgroup which node is involved to perform the reshare procedure. The number of its members must be greater than or equal to the threshold and cannot be a node that has lost private key.
 
-threshold is the threshold value, such as 3/3 or 2/3.
+`threshold` is the threshold value, such as 3/3 or 2/3.
 
-model = “0” co-management mode
+`model` = “0” co-management mode
 
-model = “1” non-co-management mode
+`model` = “1” non-co-management mode
 
 `account` is the account that initiated the request of generating this public key.
 
-Sig1 ---- SigN is empty when mode = 1
+`Sig1` ---- `SigN` is empty when mode = 1
 
-Sig1 = enodeID1@IP1:PORT1 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID1), privateKey1))
+`Sig1` = enodeID1@IP1:PORT1 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID1), privateKey1))
 
-Sig2 = enodeID2@IP2:PORT2 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID2), privateKey2))
+`Sig2` = enodeID2@IP2:PORT2 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID2), privateKey2))
 
 ....
 
-sigN = enodeIDN@IPN:PORTN + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeIDN), privateKeyN))
+`SigN` = enodeIDN@IPN:PORTN + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeIDN), privateKeyN))
 
-timestamp:time when the user initiate this request.
+`timestamp`: time when the user initiate this request.
 
 The return value is the key of the unique ID of this request .
 
@@ -265,9 +265,9 @@ The return value is the key of the unique ID of this request .
 }
 ```
 
-key is the unique ID of this request to be agreed
+`key` is the unique ID of this request to be agreed
 
-accept is AGREE/DISAGREE
+`accept` is AGREE/DISAGREE
 
 The return value is the status such as success or failure.
 
