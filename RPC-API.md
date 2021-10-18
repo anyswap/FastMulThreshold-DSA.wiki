@@ -28,9 +28,13 @@ threshold is the threshold value, such as 3/3 or 2/3.
 timestamp:The time when the user initiates this request.
 
 Sig1 ---- SigN is empty when mode = 1
+
 Sig1 = enodeID1@IP1:PORT1 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID1), privateKey1))
+
 Sig2 = enodeID2@IP2:PORT2 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID2), privateKey2))
+
 ....
+
 sigN = enodeIDN@IPN:PORTN + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeIDN), privateKeyN))
 
 The return value is the key of the unique ID of this request .
@@ -69,7 +73,9 @@ The return value is the unprocessed request of generating public key in the curr
 "TimeStamp":"XXX"
 }
 ```
+
 key is the unique ID of the request to be agreed
+
 accept is AGREE or DISAGREE
 
 The return value is the status such as success or failure.
@@ -91,24 +97,32 @@ the data format is:
 ### 6.  smpc_getAccountsBalance(pubkey string,geteracc string) string
 
 `pubkey` is the public key.
+
 `geteracc` is the login user account corresponding to the node calling the rpc.
+
 The return value is the balance of each currency under the public key.
 
 ### 7.  smpc_getReqAddrStatus(key string) string
 
 `key` is the unique ID of the request of generating public key.
-The returned data format is： {"Status":"xxx","PubKey":"xxx","Tip":"xxx","Error":"xxx","AllReply":"xxx","TimeStamp":"xxx"}
+
+The returned data format is： 
+{
+"Status":"xxx","PubKey":"xxx","Tip":"xxx","Error":"xxx","AllReply":"xxx","TimeStamp":"xxx"
+}
 
 where `AllReply` is the answer to whether all nodes in the group agree with the request of generating public key or not，its value is {} or {"Enode": "xxx1","Status": "Agree","Timestamp": "xxxx","Initiator":"0"}
 
 ### 8.  smpc_getBalance(account string,cointype string,smpcaddr string) string
 
 `account` is the account of the initiator, empty if not exists.
+
 `smpcaddr` is the mpc address.
 
 The return value is the balance of the mpc address.
 
 ### 9. smpc_sign(raw string) string
+
 'raw' is a special transaction of the request of signing . The nonce of the transaction is obtained through the smpc_getSignNonce. The data format is: 
 ```json
 {
@@ -125,10 +139,15 @@ The return value is the balance of the mpc address.
 ```
 
 pubkey is the public key.
+
 MsgHash is the hash to be signed.
+
 MsgContext is the corresponding unsigned transaction context information.
+
 The value of keytype is "EC256K1" or "ED25519".
+
 threshold is the threshold value, such as 3/3 or 2/3.
+
 timestamp: The time when the user initiated this request.
 
 The return value is the sign result(rsv).
@@ -146,6 +165,7 @@ The return value is the sign result(rsv).
 ```
 
 key is the unique ID of the request of signing to be agreed
+
 accept is AGREE/DISAGREE
 
 The return value is the status such as success or failure.
@@ -181,6 +201,7 @@ The return value is the unprocessed request of signing in the current node, the 
 ### 13. smpc_getSignStatus(key string) string
 
 `key` is the unique ID of the request of signing.
+
 The returned data format is:
 ```json
 {"Status":"xxx","Rsv":"xxx","Tip":"xxx","Error":"xxx","AllReply":"xxx","TimeStamp":"xxx"}
@@ -188,6 +209,7 @@ The returned data format is:
 where `AllReply` is the answer to whether all nodes in the group agree to sign or not，its value is `{}` or `{"Enode": "xxx1","Status": "Agree","Timestamp": "xxxx","Initiator":"0"}`
 
 ### 14. smpc_reShare(raw string) string
+
 'raw' is a special transaction of the request of resharing, the data format is:  
 ```json
 {
@@ -204,19 +226,27 @@ where `AllReply` is the answer to whether all nodes in the group agree to sign o
 ```
 
 pubkey is the public key.
+
 groupid is the id of the group contain all nodes.
+
 tsgroupid is the id of subgroup which node is involved to perform the reshare procedure. The number of its members must be greater than or equal to the threshold and cannot be a node that has lost private key.
+
 threshold is the threshold value, such as 3/3 or 2/3.
 
 model = “0” co-management mode
+
 model = “1” non-co-management mode
 
 `account` is the account that initiated the request of generating this public key.
 
 Sig1 ---- SigN is empty when mode = 1
+
 Sig1 = enodeID1@IP1:PORT1 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID1), privateKey1))
+
 Sig2 = enodeID2@IP2:PORT2 + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeID2), privateKey2))
+
 ....
+
 sigN = enodeIDN@IPN:PORTN + hex.EncodeToString(crypto.Sign(crypto.Keccak256(enodeIDN), privateKeyN))
 
 timestamp:time when the user initiate this request.
@@ -236,6 +266,7 @@ The return value is the key of the unique ID of this request .
 ```
 
 key is the unique ID of this request to be agreed
+
 accept is AGREE/DISAGREE
 
 The return value is the status such as success or failure.
