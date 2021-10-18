@@ -1,4 +1,4 @@
-### 1. start bootnode
+### 1. Start bootnode
 ```
 ./bin/cmd/bootnode --genkey=boot.key
 ./bin/cmd/bootnode --nodekey=boot.key
@@ -15,20 +15,21 @@
 ./bin/cmd/gsmpc --rpcport 5874 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48544 --nodekey "node4.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node4.log
 
 ./bin/cmd/gsmpc --rpcport 5875 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48545 --nodekey "node5.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node5.log
-
-./bin/cmd/gsmpc --rpcport 5876 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48546 --nodekey "node6.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node6.log
 ```
 
 
 ### 3. Create group id
-//gid  // 9fffdd35e5570f1a14d9b091a4d81c8fe9750536f6b8e5b9ab9591d8d75f4248b14b49f4a2be2b285a7f5155085b92d5fbdedfcf877492d038039555d93bbd8f
+example:
+//gid  
+// 9fffdd35e5570f1a14d9b091a4d81c8fe9750536f6b8e5b9ab9591d8d75f4248b14b49f4a2be2b285a7f5155085b92d5fbdedfcf877492d038039555d93bbd8f
 ```
 ./bin/cmd/gsmpc-client -cmd SetGroup -url http://127.0.0.1:5871 -ts 3/5 -node http://127.0.0.1:5871 -node http://127.0.0.1:5872 -node http://127.0.0.1:5873 -node http://127.0.0.1:5874 -node http://127.0.0.1:5875
 ```
 
 ### 4. Create a subgroup id (select node 1, 2, 3 as example)
-
-//subgid  // 905025506f0217eb8f177fdf27dc46546b8593890f3d238e6ee09a49fb696cef5c7b6d4f71661b05b3655099e3faf6398aa1ac98913527725d4a4eaaa118ce53
+example:
+//subgid  
+// 905025506f0217eb8f177fdf27dc46546b8593890f3d238e6ee09a49fb696cef5c7b6d4f71661b05b3655099e3faf6398aa1ac98913527725d4a4eaaa118ce53
 ```
 ./bin/cmd/gsmpc-client -cmd SetGroup -url http://127.0.0.1:5871 -ts 3/5 -node http://127.0.0.1:5871 -node http://127.0.0.1:5872 -node http://127.0.0.1:5873
 ```
