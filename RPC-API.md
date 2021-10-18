@@ -6,7 +6,7 @@ The return value is the nonce value of the account.
 
 ### 2.  smpc_reqDcrmAddr(raw string) string
 
-The ‘raw’ is a signed special transaction for the request of generating public key. The nonce of the transaction is obtained through the rpc smpc_getReqAddrNonce. The data format is:  
+‘raw’ is a signed special transaction for the request of generating public key. The nonce of the transaction is obtained through the rpc smpc_getReqAddrNonce. The data format is:  
 
 ```json
 {
