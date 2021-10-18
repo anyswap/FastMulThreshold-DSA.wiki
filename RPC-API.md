@@ -20,6 +20,7 @@ The return value is the nonce value of the account.
 ```
 
 model = “0” co-management mode
+
 model = “1” non-co-management mode
 
 threshold is the threshold value, such as 3/3 or 2/3.
