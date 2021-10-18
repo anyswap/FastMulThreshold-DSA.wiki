@@ -79,6 +79,7 @@ Params:
 if ed, skip this step
 
 select node 1,2,3 as example
+
 pubkey is generated in step 7
 ```
 ./bin/cmd/gsmpc-client -cmd PRESIGNDATA --keystore /home/go/Downloads/UTC--2018-10-11T01-26-58.462416324Z--3a1b3b81ed061581558a81f11d63e03129347437 --passwdfile ~/Downloads/passwdfile1 -pubkey  04d94dc405077a34b865d9e4e4cd004ee4e20d5e758dd770a49feafef9c3dadb3a98f483e3ab1085629a2d5677ec82e3503d6f5e501a79169c098085672ec5b403  -subgid 905025506f0217eb8f177fdf27dc46546b8593890f3d238e6ee09a49fb696cef5c7b6d4f71661b05b3655099e3faf6398aa1ac98913527725d4a4eaaa118ce53  -url  http://127.0.0.1:5871 --keytype EC256K1
