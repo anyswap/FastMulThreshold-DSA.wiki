@@ -122,12 +122,12 @@ curl -X POST -H "Content-Type":application/json --data '{"jsonrpc":"2.0","method
 ### 12.Let the nodes in the subgroup agree to sign
 - key is the unique ID of this sign request command and is obtained in step 11.
 ```
-./bin/cmd/gsmpc-client -cmd ACCEPTSIGN  -url http://127.0.0.1:5871 --keystore ~/Downloads/UTC--2018-10-11T01-26-58.462416324Z--3a1b3b81ed061581558a81f11d63e03129347437 --passwdfile ~/Downloads/passwdfile1 -key 0xa60365401eab5069154730cd80f00c568ab6295a0537ac1baf855c0291523c9a
+./bin/cmd/gsmpc-client -cmd ACCEPTSIGN -url http://127.0.0.1:5871 --keystore ~/Downloads/UTC--2018-10-11T01-26-58.462416324Z--3a1b3b81ed061581558a81f11d63e03129347437 --passwdfile ~/Downloads/passwdfile1 -key 0xa60365401eab5069154730cd80f00c568ab6295a0537ac1baf855c0291523c9a
 
-./bin/cmd/gsmpc-client  -cmd ACCEPTSIGN -url http://127.0.0.1:5872 --keystore
+./bin/cmd/gsmpc-client -cmd ACCEPTSIGN -url http://127.0.0.1:5872 --keystore
 ~/Downloads/UTC--2019-03-11T08-42-59.809814178Z--a0f15f85b7a24b66f1d682b7244242093ec4430d --passwdfile ~/Downloads/passwdfile2 -key 0xa60365401eab5069154730cd80f00c568ab6295a0537ac1baf855c0291523c9a
 
-./bin/cmd/gsmpc-client  -cmd ACCEPTSIGN -url http://127.0.0.1:5876 --keystore
+./bin/cmd/gsmpc-client -cmd ACCEPTSIGN -url http://127.0.0.1:5876 --keystore
 ~/Downloads/UTC--2018-10-12T11-33-28.357681948Z--1863a18ea497b7724ac7976a9ff6e060d3f9e3a1 --passwdfile ~/Downloads/passwdfile6 -key 0xa60365401eab5069154730cd80f00c568ab6295a0537ac1baf855c0291523c9a
 ```
 
