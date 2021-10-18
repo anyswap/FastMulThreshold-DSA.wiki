@@ -59,6 +59,7 @@ Params:
 ```
 
 ### 7. Accept the request of generating pubkey
+- key is obtained in step 6
 ```
 ./bin/cmd/gsmpc-client -cmd ACCEPTREQADDR  -url http://127.0.0.1:5871 --keystore /home/go/Downloads/UTC--2018-10-11T01-26-58.462416324Z--3a1b3b81ed061581558a81f11d63e03129347437 --passwdfile ~/Downloads/passwdfile1 -key 0x99eb5c871ce7dc1a2dfd22339c9266894b3fb7aebe2e7a97a6db16b7f2b0e095
 
@@ -76,11 +77,9 @@ Params:
 ```
 
 ### 8. Pre-generated sign data
-if ed, skip this step
-
-select node 1,2,3 as example
-
-pubkey is generated in step 7
+- if ed, skip this step
+- select node 1,2,3 as example
+-  pubkey is obtained in step 7 
 ```
 ./bin/cmd/gsmpc-client -cmd PRESIGNDATA --keystore /home/go/Downloads/UTC--2018-10-11T01-26-58.462416324Z--3a1b3b81ed061581558a81f11d63e03129347437 --passwdfile ~/Downloads/passwdfile1 -pubkey  04d94dc405077a34b865d9e4e4cd004ee4e20d5e758dd770a49feafef9c3dadb3a98f483e3ab1085629a2d5677ec82e3503d6f5e501a79169c098085672ec5b403  -subgid 905025506f0217eb8f177fdf27dc46546b8593890f3d238e6ee09a49fb696cef5c7b6d4f71661b05b3655099e3faf6398aa1ac98913527725d4a4eaaa118ce53  -url  http://127.0.0.1:5871 --keytype EC256K1
 ```
@@ -92,7 +91,7 @@ Params:
 - msgcontext is the information of the cross-chain bridge, you can just ignore this default.
 - keytype: EC256K1 or ED25519.
 
-////123
+- select node 1,2,3 as example
 
 ```
 ./bin/cmd/gsmpc-client -cmd SIGN -ts 3/5 --keystore /home/go/Downloads/UTC--2018-10-11T01-26-58.462416324Z--3a1b3b81ed061581558a81f11d63e03129347437 --passwdfile ~/Downloads/xxxx1 -gid 905025506f0217eb8f177fdf27dc46546b8593890f3d238e6ee09a49fb696cef5c7b6d4f71661b05b3655099e3faf6398aa1ac98913527725d4a4eaaa118ce53 -mode 0 -url http://127.0.0.1:5871 --keytype EC256K1 -pubkey 04d94dc405077a34b865d9e4e4cd004ee4e20d5e758dd770a49feafef9c3dadb3a98f483e3ab1085629a2d5677ec82e3503d6f5e501a79169c098085672ec5b403 -msghash 0x90e032be062dd0dc689fa23df8c044936a2478cb602b292c7397354238a67d88  -msgcontext '{"swapInfo":{"swapid":"0x4f62545cdd05cc346c75bb42f685a18a02621e91512e0806eac528d0b2f6aa5f","swaptype":1,"bind":"0x0520e8e5e08169c4dbc1580dc9bf56638532773a","identifier":"ssUSDT2FSN"},"extra":{"ethExtra":{"gas":90000,"gasPrice":1000000000,"nonce":1}}}'
