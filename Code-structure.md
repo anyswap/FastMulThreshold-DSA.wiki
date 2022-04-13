@@ -4,7 +4,6 @@
 ├── LICENSE
 ├── Makefile
 ├── README.md
-├── bin
 ├── bootnode-test.sh
 ├── build
 ├── build.sh
@@ -27,7 +26,7 @@
 
 ## Code details
 
-bin/cmd/: cmd programs such as gsmpc, gsmpc-client
+build/bin/: cmd programs such as gsmpc, gsmpc-client
 
 build: It is related to the compilation and is forked from the go-ethereum source code.
 
