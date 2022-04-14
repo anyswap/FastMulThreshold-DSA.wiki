@@ -189,7 +189,7 @@ The return value is the unprocessed request of signing in the current node, the 
 {
 "Data":
 [
-{"Key":"xxxxx","Account":"xxxxx","PubKey":"xxxx","MsgHash":"xxxx","MsgContext":"xxxx","KeyType":"xxxx","GroupId":"xxxx","Nonce":"xxxxx","ThresHold":"xxxx","Mode":"xxxx","TimeStamp":"xxxxx"},{"Key":"xxxxx","Account":"xxxxx","PubKey":"xxxx","MsgHash":"xxxx","MsgContext":"xxxx","KeyType":"xxxx","GroupId":"xxxx","Nonce":"xxxxx","ThresHold":"xxxx","Mode":"xxxx","TimeStamp":"xxxxx"}
+{"Raw":"xxxxxx","Key":"xxxxx","Account":"xxxxx","PubKey":"xxxx","MsgHash":"xxxx","MsgContext":"xxxx","KeyType":"xxxx","GroupId":"xxxx","Nonce":"xxxxx","ThresHold":"xxxx","Mode":"xxxx","TimeStamp":"xxxxx"},{"Raw":"xxxxxx","Key":"xxxxx","Account":"xxxxx","PubKey":"xxxx","MsgHash":"xxxx","MsgContext":"xxxx","KeyType":"xxxx","GroupId":"xxxx","Nonce":"xxxxx","ThresHold":"xxxx","Mode":"xxxx","TimeStamp":"xxxxx"}
 ],
 "Error":"",
 "Status":"Success",
