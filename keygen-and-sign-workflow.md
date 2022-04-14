@@ -1,4 +1,4 @@
-### 1. Start bootnode
+### 1. Start bootnode and get the bootnode key that will be used for parameter --bootnodes
 ```
 ./build/bin/bootnode --genkey=boot.key
 ./build/bin/bootnode --nodekey=boot.key
