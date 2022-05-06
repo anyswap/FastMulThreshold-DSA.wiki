@@ -140,7 +140,7 @@ The return value is the balance of the mpc address.
 
 `pubkey` is the public key.
 
-`MsgHash` is the hash to be signed.
+Assuming that the byte array to be signed is MSG, msghash = '0x' + hex Encodetostring (MSG), `MsgHash` is the array of msghash. 
 
 `MsgContext` is the corresponding unsigned transaction context information.
 
