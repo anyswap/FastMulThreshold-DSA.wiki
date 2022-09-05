@@ -6,15 +6,15 @@
 
 ### 2. Start 5 mpc nodes
 ```
-./build/bin/gsmpc --rpcport 5871 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48541 --nodekey "node1.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1  --presignnum 1000 --verbosity 5  2>&1 | tee node1.log
+./build/bin/gsmpc --rpcport 5871 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48541 --nodekey "node1.key" --verbosity 5 --nonetrestrict=false 2>&1 | tee node1.log
 
-./build/bin/gsmpc --rpcport 5872 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48542 --nodekey "node2.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node2.log
+./build/bin/gsmpc --rpcport 5872 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48542 --nodekey "node2.key" --verbosity 5 --nonetrestrict=false 2>&1 | tee node2.log
 
-./build/bin/gsmpc --rpcport 5873 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48543 --nodekey "node3.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node3.log
+./build/bin/gsmpc --rpcport 5873 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48543 --nodekey "node3.key" --verbosity 5 --nonetrestrict=false 2>&1 | tee node3.log
 
-./build/bin/gsmpc --rpcport 5874 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48544 --nodekey "node4.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node4.log
+./build/bin/gsmpc --rpcport 5874 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48544 --nodekey "node4.key" --verbosity 5 --nonetrestrict=false 2>&1 | tee node4.log
 
-./build/bin/gsmpc --rpcport 5875 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48545 --nodekey "node5.key" --waitmsg 100   --rotate 2  --maxage 72 --trytimes 1 --presignnum 1000 --verbosity 5  2>&1 | tee node5.log
+./build/bin/gsmpc --rpcport 5875 --bootnodes "enode://d13ff378464867d4ebef8774c55fb053dfafc97141ad04ad9710d96afff619ba9751c17444b416805cda8eb70f7e3bfd1f1eb1b65c7799a74b38e141c066ad65@127.0.0.1:4440" --port 48545 --nodekey "node5.key" --verbosity 5 --nonetrestrict=false 2>&1 | tee node5.log
 ```
 
 
