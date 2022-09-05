@@ -77,7 +77,7 @@
 ```
 
 ### 8. Pre-generated sign data
-- Mode = 2 does not need to be pre generated or automatically pre generated. Other mode values need to do this.
+- mode = 2 does not need to be pre generated or automatically pre generated. Other mode values need to do this.
 - if ed, skip this step.
 - select node 1,2,3 as example.
 -  pubkey is the public key obtained in step 7.
