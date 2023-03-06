@@ -1,0 +1,15 @@
+### 1. func handleMessage(conn net.Conn,msg string)
+
+`conn` is the socket connection.
+
+`msg` is the message sending to socket server.
+
+The function of this function is to obtain and process the received messages from the socket server. 
+
+### 2.  func HandleKGRound0Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round0 data structure.
+
+The function of this function is to Process the calculation process of ec keygen round0. 
