@@ -13,3 +13,21 @@ The function of this function is to obtain and process the received messages fro
 `content` is the EC KeyGen Round0 data structure.
 
 The function of this function is to Process the calculation process of ec keygen round0. 
+
+### 3.  func HandleKGRound1Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round1 data structure.
+
+The function of this function is to Process the calculation process of ec keygen round1. 
+
+### 4.  func HandleKGRound2SquareFreeProve(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round2 SquareFree Prove data structure.
+
+The function of this function is to Process the calculation process of ec keygen round2 SquareFree Prove. 
+
+
