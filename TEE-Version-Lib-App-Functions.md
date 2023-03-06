@@ -46,6 +46,81 @@ The function of this function is to Process the calculation process of ec keygen
 
 The function of this function is to Process the calculation process of ec keygen round3. 
 
+### 7.  func HandleKGRound4VssCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round4 Vss Check data structure.
+
+The function of this function is to Process the calculation process of ec keygen round4 Vss Check.
+
+### 8.  func HandleKGRound4DeCom(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round4 commitment data structure.
+
+The function of this function is to Process the calculation process of ec keygen round4 commitment. 
+
+### 9.  func HandleKGRound5SquareFee(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round5 SquareFee data structure.
+
+The function of this function is to Process the calculation process of ec keygen round5 SquareFee.
+
+### 10.  func HandleKGRound5Hv(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round5 HvProve data structure.
+
+The function of this function is to Process the calculation process of ec keygen round5 HvProve. 
+
+### 11.  func HandleKGRound6ComCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round6 commitment check data structure.
+
+The function of this function is to Process the calculation process of ec keygen round6 commitment check. 
+
+### 12.  func HandleKGRound6SquareFeeCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round6 SquareFee Check data structure.
+
+The function of this function is to Process the calculation process of ec keygen round6 SquareFee Check. 
+
+### 13.  func HandleKGRound6HvCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round6 HvProve Check data structure.
+
+The function of this function is to Process the calculation process of ec keygen round6 HvProve Check. 
+
+### 14.  func HandleKGRound6Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round6 data structure.
+
+### 15.  func HandleKGRound7Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round7 data structure.
+
+
+
+
+
+
+
+
 
 
 
