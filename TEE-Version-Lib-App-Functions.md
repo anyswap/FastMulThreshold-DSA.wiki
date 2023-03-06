@@ -338,6 +338,170 @@ The function of this function is to Process the calculation process of ed keygen
 
 The function of this function is to Process the calculation process of ed keygen round4.
 
+### 44.  func HandleEDKGRound4Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round4 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round4.
+
+### 45.  func HandleEDKGRound5Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round5 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round5.
+
+### 46.  func HandleEDKGRound6VssCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round6 Vss Check data structure.
+
+The function of this function is to Process the calculation process of ed keygen round6 vss check.
+
+### 47.  func HandleEDKGRound6Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round6 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round6.
+
+### 48.  func HandleEDSigningRound1Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round1 data structure.
+
+The function of this function is to Process the calculation process of ed signing round1.
+
+### 49.  func HandleEDSigningRound2Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round2 data structure.
+
+The function of this function is to Process the calculation process of ed signing round2.
+
+### 50.  func HandleEDSigningRound3Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round3 data structure.
+
+The function of this function is to Process the calculation process of ed signing round3.
+
+### 51.  func HandleEDSigningRound4Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round4 data structure.
+
+The function of this function is to Process the calculation process of ed signing round4.
+
+### 52.  func HandleEDSigningRound5Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round5 data structure.
+
+The function of this function is to Process the calculation process of ed signing round5.
+
+### 53.  func HandleEDSigningRound6Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round6 data structure.
+
+The function of this function is to Process the calculation process of ed signing round6.
+
+### 54.  func HandleEDSigningRound7Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing Round7 data structure.
+
+The function of this function is to Process the calculation process of ed signing round7.
+
+### 55.  func HandleECKGTeeValidateData(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen TeeValidateData data structure.
+
+The function of this function is to Process the calculation process of ec keygen TeeValidateData.
+
+### 56.  func HandleECSigningTeeValidateData(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing TeeValidateData data structure.
+
+The function of this function is to Process the calculation process of ec signing TeeValidateData.
+
+### 57.  func HandleEDKGTeeValidateData(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen TeeValidateData data structure.
+
+The function of this function is to Process the calculation process of ed keygen TeeValidateData.
+
+### 58.  func HandleEDSigningTeeValidateData(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED Signing TeeValidateData data structure.
+
+The function of this function is to Process the calculation process of ed signing TeeValidateData.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
