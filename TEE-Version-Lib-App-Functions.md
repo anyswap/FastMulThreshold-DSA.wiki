@@ -114,6 +114,236 @@ The function of this function is to Process the calculation process of ec keygen
 
 `content` is the EC KeyGen Round7 data structure.
 
+### 16.  func HandleSigningRound1Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round1 data structure.
+
+The function of this function is to Process the calculation process of ec siging round1. 
+
+### 17.  func HandleSigningRound2PaiEnc(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round2 paillier encryption data structure.
+
+The function of this function is to Process the calculation process of ec siging round2 paillier encryption. 
+
+### 18.  func HandleSigningRound2Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round2 data structure.
+
+The function of this function is to Process the calculation process of ec siging round2.
+
+### 19.  func HandleSigningRound3Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round3 data structure.
+
+The function of this function is to Process the calculation process of ec siging round3.
+
+### 20.  func HandleSigningRound4MtARangeProofCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round4 MtARangeProof Check data structure.
+
+The function of this function is to Process the calculation process of ec siging round4 MtARangeProof Check.
+
+### 21.  func HandleSigningRound4ComCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round4 commitment check data structure.
+
+The function of this function is to Process the calculation process of ec siging round4 commitment check.
+
+### 22.  func HandleSigningRound4Beta(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round4 beta value calculation data structure.
+
+The function of this function is to Process the calculation process of ec siging round3.
+
+### 23.  func HandleSigningRound4Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round4 data structure.
+
+The function of this function is to Process the calculation process of ec siging round4.
+
+### 24.  func HandleSigningRound4Msg1(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round41 data structure.
+
+The function of this function is to Process the calculation process of ec siging round41.
+
+### 25.  func HandleSigningRound5MtARespZKProofCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round5 MtARespZKProof Check data structure.
+
+The function of this function is to Process the calculation process of ec siging round5 MtARespZKProof Check.
+
+### 26.  func HandleSigningRound5ComCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round5 commitment check data structure.
+
+The function of this function is to Process the calculation process of ec siging round5 commitment check.
+
+### 27.  func HandleSigningRound5Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round5 data structure.
+
+The function of this function is to Process the calculation process of ec siging round5.
+
+### 28.  func HandleSigningRound6Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round6 data structure.
+
+The function of this function is to Process the calculation process of ec siging round6.
+
+### 29.  func HandleSigningRound7ComCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round7 commitment check data structure.
+
+The function of this function is to Process the calculation process of ec siging round7 commitment check.
+
+### 30.  func HandleSigningRound7DeCom(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round7 commitment data structure.
+
+The function of this function is to Process the calculation process of ec siging round7 commitment.
+
+### 31.  func HandleSigningRound7Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round7 data structure.
+
+The function of this function is to Process the calculation process of ec siging round7.
+
+### 32.  func HandleSigningRound8PDLwSlackCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round8 PDLwSlack Check data structure.
+
+The function of this function is to Process the calculation process of ec siging round8 PDLwSlack Check.
+
+### 33.  func HandleSigningRound8CalcK1R(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round8 K1R calculation data structure.
+
+The function of this function is to Process the calculation process of ec siging round8 K1R calculation.
+
+### 34.  func HandleSigningRound8Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round8 data structure.
+
+The function of this function is to Process the calculation process of ec siging round8.
+
+### 35.  func HandleSigningRound9Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round9 data structure.
+
+The function of this function is to Process the calculation process of ec siging round9.
+
+### 36.  func HandleSigningRound10Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round10 data structure.
+
+The function of this function is to Process the calculation process of ec siging round10.
+
+### 37.  func HandleSigningRound11Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC Signing Round11 data structure.
+
+The function of this function is to Process the calculation process of ec siging round11.
+
+### 38.  func HandleEDKGRound0Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round0 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round0.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
