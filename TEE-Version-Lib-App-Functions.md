@@ -30,4 +30,26 @@ The function of this function is to Process the calculation process of ec keygen
 
 The function of this function is to Process the calculation process of ec keygen round2 SquareFree Prove. 
 
+### 5.  func HandleKGRound2VssShare(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round2 Vss Share data structure.
+
+The function of this function is to Process the calculation process of ec keygen round2 Vss Share. 
+
+### 6.  func HandleKGRound3Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the EC KeyGen Round3 data structure.
+
+The function of this function is to Process the calculation process of ec keygen round3. 
+
+
+
+
+
+
+
 
