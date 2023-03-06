@@ -20,7 +20,7 @@
 ├── p2p
 ├── rpc
 ├── smpc
-├── smpc-lib
+├── tss-lib
 └── test
 ```
 
@@ -48,6 +48,6 @@ rpc: forked from the go-ethereum, new code in the smpc directory, provide rpc se
 
 smpc: core code of keygen/sign/reshare functions, etc.
 
-smpc-lib: core libs of gg18/gg20 algorithm.
+tss-lib: core libs of gg18/gg20 algorithm.
 
 test: test script.
