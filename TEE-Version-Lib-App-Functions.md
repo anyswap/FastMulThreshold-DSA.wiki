@@ -298,6 +298,59 @@ The function of this function is to Process the calculation process of ec siging
 
 The function of this function is to Process the calculation process of ed keygen round0.
 
+### 39.  func HandleEDKGRound1Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round1 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round1.
+
+### 40.  func HandleEDKGRound2Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round2 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round2.
+
+### 41.  func HandleEDKGRound3Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round3 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round3.
+
+### 42.  func HandleEDKGRound4ComCheck(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round4 commitment check data structure.
+
+The function of this function is to Process the calculation process of ed keygen round4 commitment check.
+
+### 43.  func HandleEDKGRound4Msg(conn net.Conn,content string)
+
+`conn` is the socket connection.
+
+`content` is the ED KeyGen Round4 data structure.
+
+The function of this function is to Process the calculation process of ed keygen round4.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
